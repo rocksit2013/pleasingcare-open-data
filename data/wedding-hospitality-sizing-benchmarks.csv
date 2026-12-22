@@ -1,0 +1,11 @@
+guest_count,bridal_party_wallets,groom_party_wallets,climate_profile,event_hours,restroom_trays,restroom_dispenser_wallets,welcome_bag_wallets,total_100ct_8mm_wallets,total_oversized_125x75mm_sheets,recommended_6packs_600ct,fulfillment_tier
+30,2,2,indoor,5,0,0,0,4,400,1,"1 x 6-Packs ($30.95 USD, Free US Ship)"
+50,4,4,warm,6,1,1,0,9,900,2,"2 x 6-Packs ($61.90 USD, Free US Ship)"
+75,5,5,warm,7,2,4,0,14,1400,3,"3 x 6-Packs ($92.85 USD, Free US Ship)"
+100,6,6,indoor,8,2,4,0,16,1600,3,"3 x 6-Packs ($92.85 USD, Free US Ship)"
+120,6,6,warm,8,2,4,0,16,1600,3,"3 x 6-Packs ($92.85 USD, Free US Ship)"
+150,8,8,warm,8,2,4,0,20,2000,4,Wholesale Custom Quote (20+ wallets)
+150,6,6,humid,10,2,4,83,99,9900,17,Wholesale Custom Quote (20+ wallets)
+180,8,8,humid,9,2,4,0,20,2000,4,Wholesale Custom Quote (20+ wallets)
+200,10,10,humid,9,4,8,0,28,2800,5,Wholesale Custom Quote (20+ wallets)
+250,10,10,warm,9,4,8,138,166,16600,28,Wholesale Custom Quote (20+ wallets)

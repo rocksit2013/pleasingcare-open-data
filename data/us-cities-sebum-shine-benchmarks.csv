@@ -1,0 +1,31 @@
+city,state,season,temp_high_c,dew_point_c,relative_humidity_pct,uv_index,shine_index_0_to_10,shine_band,estimated_oversized_125x75mm_sheets_per_day,recommended_pleasingcare_wallet
+Miami,FL,Summer,32.5,24.2,76,10.2,9.6,Extreme,4,Bamboo Charcoal 125x75mm (Unscented)
+Miami,FL,Winter,25.0,17.5,68,6.2,5.7,Moderate,3,Green Tea or Rose 125x75mm
+Houston,TX,Summer,34.5,23.5,72,9.8,9.5,Extreme,4,Bamboo Charcoal 125x75mm (Unscented)
+New Orleans,LA,Summer,33.2,24.0,77,9.6,9.6,Extreme,4,Bamboo Charcoal 125x75mm (Unscented)
+Orlando,FL,Summer,33.4,23.1,74,10.0,9.4,Extreme,4,Bamboo Charcoal 125x75mm (Unscented)
+Charleston,SC,Summer,31.8,22.8,75,9.2,9.0,Extreme,4,Bamboo Charcoal 125x75mm (Unscented)
+Charleston,SC,Spring,24.5,16.2,67,7.5,5.3,Moderate,2,Green Tea or Rose 125x75mm
+Atlanta,GA,Summer,31.6,20.4,69,9.1,8.0,Extreme,4,Bamboo Charcoal 125x75mm (Unscented)
+Austin,TX,Summer,36.2,20.8,60,9.9,8.4,Extreme,4,Bamboo Charcoal 125x75mm (Unscented)
+Dallas,TX,Summer,35.8,20.1,58,9.7,8.2,Extreme,4,Bamboo Charcoal 125x75mm (Unscented)
+Savannah,GA,Summer,32.6,22.9,74,9.4,9.1,Extreme,4,Bamboo Charcoal 125x75mm (Unscented)
+Nashville,TN,Summer,31.9,20.2,68,8.9,8.0,Extreme,4,Bamboo Charcoal 125x75mm (Unscented)
+Washington,DC,Summer,31.2,19.8,66,8.6,7.7,High,4,Bamboo Charcoal 125x75mm (Unscented)
+New York,NY,Summer,29.5,18.6,65,8.3,6.9,High,3,Bamboo Charcoal 125x75mm (Unscented)
+New York,NY,Winter,4.2,-3.5,58,2.1,0.6,Low,1,Green Tea or Rose 125x75mm
+Chicago,IL,Summer,28.4,17.8,65,8.0,6.5,High,3,Bamboo Charcoal 125x75mm (Unscented)
+Philadelphia,PA,Summer,30.4,18.9,65,8.4,7.2,High,3,Bamboo Charcoal 125x75mm (Unscented)
+Boston,MA,Summer,27.8,17.1,66,7.8,6.2,High,3,Green Tea or Rose 125x75mm
+Honolulu,HI,Summer,31.0,20.6,66,10.8,8.0,Extreme,4,Bamboo Charcoal 125x75mm (Unscented)
+Tampa,FL,Summer,32.8,23.6,74,10.1,9.4,Extreme,4,Bamboo Charcoal 125x75mm (Unscented)
+Phoenix,AZ,Summer,41.2,11.5,24,10.6,5.1,Moderate,2,Green Tea or Rose 125x75mm
+Las Vegas,NV,Summer,39.8,7.2,18,10.3,4.0,Moderate,2,Green Tea or Rose 125x75mm
+Los Angeles,CA,Summer,26.5,15.2,62,9.2,5.4,Moderate,2,Green Tea or Rose 125x75mm
+San Diego,CA,Summer,24.2,16.0,70,9.0,5.4,Moderate,2,Green Tea or Rose 125x75mm
+San Francisco,CA,Summer,20.1,11.8,72,7.9,3.4,Low,1,Green Tea or Rose 125x75mm
+Seattle,WA,Summer,24.5,11.6,56,7.2,3.6,Moderate,2,Green Tea or Rose 125x75mm
+Denver,CO,Summer,31.0,7.8,32,9.8,3.5,Moderate,2,Green Tea or Rose 125x75mm
+Minneapolis,MN,Summer,28.2,16.9,63,7.9,6.1,High,3,Green Tea or Rose 125x75mm
+Charlotte,NC,Summer,31.5,19.9,68,9.0,7.8,High,4,Bamboo Charcoal 125x75mm (Unscented)
+San Antonio,TX,Summer,35.6,21.5,63,9.9,8.7,Extreme,4,Bamboo Charcoal 125x75mm (Unscented)
