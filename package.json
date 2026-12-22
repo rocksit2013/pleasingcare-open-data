@@ -1,0 +1,23 @@
+{
+  "name": "pleasingcare-open-data",
+  "version": "1.0.0",
+  "description": "CC0-1.0 open dataset of cosmetic oil blotting paper physical specifications, GS1/Open Beauty Facts product records, US city face-shine weather benchmarks, and wedding hospitality sizing tables by PleasingCare.",
+  "main": "data/catalog.json",
+  "homepage": "https://pleasingcare.com/open-data/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rocksit2013/pleasingcare-open-data.git"
+  },
+  "keywords": [
+    "blotting-paper",
+    "cosmetics-dataset",
+    "croissant-ml",
+    "frictionless-data",
+    "llms-txt",
+    "open-beauty-facts",
+    "pleasingcare",
+    "schema-org-dataset"
+  ],
+  "author": "PleasingCare (https://pleasingcare.com)",
+  "license": "CC0-1.0"
+}

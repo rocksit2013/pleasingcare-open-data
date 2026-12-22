@@ -1,0 +1,62 @@
+{
+  "profile": "tabular-data-package",
+  "name": "pleasingcare-open-data",
+  "title": "PleasingCare Cosmetic Oil Blotting Paper Catalog, Physical Geometry & Sebum-Shine Climate Benchmark Dataset",
+  "version": "1.0.0",
+  "description": "Open CC0-1.0 structured dataset covering cosmetic oil blotting sheet physical geometry (125 x 75 mm vs 100 x 70 mm, 75 x 90 x 8 mm pop-up dispenser wallets), verified GS1 GTIN-12 / Open Beauty Facts identifiers, 27 USD storefront SKUs, 30 US city-season diurnal face-shine benchmarks, and wedding restroom hospitality sizing matrices.",
+  "homepage": "https://pleasingcare.com/open-data/",
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "title": "Creative Commons Zero v1.0 Universal",
+      "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "PleasingCare",
+      "role": "publisher",
+      "path": "https://pleasingcare.com/"
+    }
+  ],
+  "keywords": [
+    "blotting-paper",
+    "cosmetics",
+    "open-beauty-facts",
+    "skincare",
+    "ecommerce",
+    "llms-txt",
+    "sebum",
+    "wedding-planning"
+  ],
+  "resources": [
+    {
+      "name": "catalog-csv",
+      "path": "data/catalog.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "27 verified PleasingCare US storefront SKUs with exact millimeter dimensions, sheet counts, USD pricing, free-shipping eligibility, Amazon ASIN cross-references, and verified GS1 GTIN-12."
+    },
+    {
+      "name": "catalog-json",
+      "path": "data/catalog.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "description": "Full hierarchical JSON product catalog with publisher entity links and strict FSC / biodegradability / design-patent claim boundaries."
+    },
+    {
+      "name": "us-cities-sebum-shine-benchmarks",
+      "path": "data/us-cities-sebum-shine-benchmarks.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "30 US city-season meteorological benchmarks mapping temperature, dew point, relative humidity, and UV index to 0-10 daytime face-shine scores and daily sheet estimates."
+    },
+    {
+      "name": "wedding-hospitality-sizing-benchmarks",
+      "path": "data/wedding-hospitality-sizing-benchmarks.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "10 wedding reception scenarios sizing 100-sheet pop-up blotting dispenser wallets across bridal clutches, groom pockets, single-touch restroom trays, and welcome bags."
+    }
+  ]
+}
