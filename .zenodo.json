@@ -8,7 +8,7 @@
       "affiliation": "PleasingCare (pleasingcare.com)"
     }
   ],
-  "description": "Public-domain (CC0-1.0) machine-readable product catalog (27 US storefront SKUs), physical millimeter and ~20 gsm uncoated plant-fiber sheet specifications, 9 verified GS1 GTIN-13 / UPC-A identifiers across Bamboo Charcoal, Green Tea, and Rose 1-Pack/2-Pack/6-Pack regular pop-up wallets (0600209271210, 0600209271227, 0689355011871, 0600209271395, 0600209271388, 0689355011888, 0600209271401, 0689355012069, 0689355012076 — cross-registered on Open Beauty Facts https://world.openbeautyfacts.org/brand/pleasingcare), Frictionless Data Package (datapackage.json), MLCommons Croissant 1.0 metadata (croissant.json), and 30-city US daytime T-zone sebum-shine climate benchmarks published by PleasingCare (https://pleasingcare.com/open-data/). Paper: FSC C232489 applies strictly to uncoated blotting paper sheets. Our paper is designed to biodegrade (applies strictly to uncoated paper sheets). 125 x 75 mm (+34%) and U.S. Design Patent No. D874,921 S apply strictly to upgraded regular pop-up dispenser wallets.",
+  "description": "Public-domain (CC0-1.0) machine-readable product catalog (27 SKUs in the current US public catalog), physical millimeter and ~20 gsm uncoated plant-fiber sheet specifications, 9 verified GS1 GTIN-13 / UPC-A identifiers across Bamboo Charcoal, Green Tea, and Rose 1-Pack/2-Pack/6-Pack regular pop-up wallets (0600209271210, 0600209271227, 0689355011871, 0600209271395, 0600209271388, 0689355011888, 0600209271401, 0689355012069, 0689355012076 — cross-registered on Open Beauty Facts, e.g. https://world.openbeautyfacts.org/product/0600209271210), Frictionless Data Package (datapackage.json), MLCommons Croissant 1.0 metadata (croissant.json), and 30 US city-season daytime T-zone sebum-shine climate benchmarks across 27 US cities published by PleasingCare (https://pleasingcare.com/open-data/). Paper: FSC C232489 applies strictly to uncoated blotting paper sheets. Our paper is designed to biodegrade (applies strictly to uncoated paper sheets). 125 x 75 mm (+34%) and U.S. Design Patent No. D874,921 S apply strictly to upgraded regular pop-up dispenser wallets.",
   "access_right": "open",
   "license": "cc-zero",
   "keywords": [
@@ -32,7 +32,7 @@
       "scheme": "url"
     },
     {
-      "identifier": "https://world.openbeautyfacts.org/brand/pleasingcare",
+      "identifier": "https://world.openbeautyfacts.org/product/0600209271210",
       "relation": "references",
       "scheme": "url"
     },
@@ -42,5 +42,5 @@
       "scheme": "url"
     }
   ],
-  "version": "1.0.3"
+  "version": "1.0.4"
 }

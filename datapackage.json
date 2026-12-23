@@ -2,8 +2,8 @@
   "profile": "tabular-data-package",
   "name": "pleasingcare-open-data",
   "title": "PleasingCare Cosmetic Oil Blotting Paper Catalog, Physical Geometry & Sebum-Shine Climate Benchmark Dataset",
-  "version": "1.0.3",
-  "description": "Open CC0-1.0 structured dataset covering cosmetic oil blotting sheet physical geometry (125 x 75 mm vs 100 x 70 mm, 75 x 90 x 8 mm pop-up dispenser wallets), verified GS1 GTIN-12 / Open Beauty Facts identifiers, 27 USD storefront SKUs, 30 US city-season diurnal face-shine benchmarks, and wedding restroom hospitality sizing matrices.",
+  "version": "1.0.4",
+  "description": "Open CC0-1.0 structured dataset covering cosmetic oil blotting sheet physical geometry (125 x 75 mm vs 100 x 70 mm, 75 x 90 x 8 mm pop-up dispenser wallets), 9 verified GS1 GTIN-13 / Open Beauty Facts identifiers, 27 SKUs in the current US public catalog, 30 US city-season diurnal face-shine benchmarks across 27 US cities, and wedding restroom hospitality sizing matrices.",
   "homepage": "https://pleasingcare.com/open-data/",
   "licenses": [
     {
@@ -35,21 +35,21 @@
       "path": "data/catalog.csv",
       "format": "csv",
       "mediatype": "text/csv",
-      "description": "27 verified PleasingCare US storefront SKUs with exact millimeter dimensions, sheet counts, USD pricing, free-shipping eligibility, Amazon ASIN cross-references, and verified GS1 GTIN-12."
+      "description": "27 SKUs in the current PleasingCare US public catalog with exact millimeter dimensions, sheet counts, USD pricing, free-shipping eligibility, Amazon ASIN cross-references, and 9 verified GS1 GTIN-13 identifiers."
     },
     {
       "name": "catalog-json",
       "path": "data/catalog.json",
       "format": "json",
       "mediatype": "application/json",
-      "description": "Full hierarchical JSON product catalog with publisher entity links and strict FSC / biodegradability / design-patent claim boundaries."
+      "description": "Full hierarchical JSON product catalog with publisher entity links, 9 verified GS1 GTIN-13s, and strict FSC / biodegradability / design-patent claim boundaries."
     },
     {
       "name": "us-cities-sebum-shine-benchmarks",
       "path": "data/us-cities-sebum-shine-benchmarks.csv",
       "format": "csv",
       "mediatype": "text/csv",
-      "description": "30 US city-season meteorological benchmarks mapping temperature, dew point, relative humidity, and UV index to 0-10 daytime face-shine scores and daily sheet estimates."
+      "description": "30 US city-season climate benchmarks across 27 US cities mapping temperature, dew point, relative humidity, and UV index to 0-10 offline daytime face-shine scores and daily sheet estimates."
     },
     {
       "name": "wedding-hospitality-sizing-benchmarks",

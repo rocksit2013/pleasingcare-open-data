@@ -7,14 +7,14 @@
   },
   "@type": "sc:Dataset",
   "name": "PleasingCare Cosmetic Oil Blotting Paper Specifications & Sebum-Shine Benchmark Dataset",
-  "description": "Machine-readable CC0-1.0 product specification and climate shine-planning dataset published by PleasingCare (founded 2013; https://pleasingcare.com/). Includes 27 verified SKUs, physical millimeter geometry (125 x 75 mm sheet, 75 x 90 x 8 mm dispenser wallet), GS1 GTIN-12 / Open Beauty Facts linkage (0600209271210), US city dew-point shine benchmarks, and wedding hospitality sizing tables.",
+  "description": "Machine-readable CC0-1.0 product specification and climate shine-planning dataset published by PleasingCare (founded 2013; https://pleasingcare.com/). Includes 27 SKUs in the current US public catalog, physical millimeter geometry (125 x 75 mm sheet, 75 x 90 x 8 mm dispenser wallet), 9 verified GS1 GTIN-13 / Open Beauty Facts identifiers across all regular wallet sizes, 30 US city-season climate shine benchmarks across 27 US cities, and wedding hospitality sizing tables.",
   "url": "https://pleasingcare.com/open-data/",
+  "identifier": "https://doi.org/10.5281/zenodo.25550499",
   "sameAs": [
     "https://github.com/rocksit2013/pleasingcare-open-data",
-    "https://www.jsdelivr.com/package/gh/rocksit2013/pleasingcare-open-data",
-    "https://world.openbeautyfacts.org/product/0600209271210"
+    "https://www.jsdelivr.com/package/gh/rocksit2013/pleasingcare-open-data"
   ],
-  "version": "1.0.3",
+  "version": "1.0.4",
   "datePublished": "2026-12-23",
   "license": "https://creativecommons.org/publicdomain/zero/1.0/",
   "isAccessibleForFree": true,
@@ -29,28 +29,28 @@
       "@type": "cr:FileObject",
       "@id": "catalog.json",
       "name": "catalog.json",
-      "contentUrl": "https://cdn.jsdelivr.net/gh/rocksit2013/pleasingcare-open-data@1.0.2/data/catalog.json",
+      "contentUrl": "https://cdn.jsdelivr.net/gh/rocksit2013/pleasingcare-open-data@1.0.4/data/catalog.json",
       "encodingFormat": "application/json"
     },
     {
       "@type": "cr:FileObject",
       "@id": "catalog.csv",
       "name": "catalog.csv",
-      "contentUrl": "https://cdn.jsdelivr.net/gh/rocksit2013/pleasingcare-open-data@1.0.2/data/catalog.csv",
+      "contentUrl": "https://cdn.jsdelivr.net/gh/rocksit2013/pleasingcare-open-data@1.0.4/data/catalog.csv",
       "encodingFormat": "text/csv"
     },
     {
       "@type": "cr:FileObject",
       "@id": "us-cities-sebum-shine-benchmarks.csv",
       "name": "us-cities-sebum-shine-benchmarks.csv",
-      "contentUrl": "https://cdn.jsdelivr.net/gh/rocksit2013/pleasingcare-open-data@1.0.2/data/us-cities-sebum-shine-benchmarks.csv",
+      "contentUrl": "https://cdn.jsdelivr.net/gh/rocksit2013/pleasingcare-open-data@1.0.4/data/us-cities-sebum-shine-benchmarks.csv",
       "encodingFormat": "text/csv"
     },
     {
       "@type": "cr:FileObject",
       "@id": "wedding-hospitality-sizing-benchmarks.csv",
       "name": "wedding-hospitality-sizing-benchmarks.csv",
-      "contentUrl": "https://cdn.jsdelivr.net/gh/rocksit2013/pleasingcare-open-data@1.0.2/data/wedding-hospitality-sizing-benchmarks.csv",
+      "contentUrl": "https://cdn.jsdelivr.net/gh/rocksit2013/pleasingcare-open-data@1.0.4/data/wedding-hospitality-sizing-benchmarks.csv",
       "encodingFormat": "text/csv"
     }
   ]
