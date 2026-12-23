@@ -2,7 +2,7 @@
   "profile": "tabular-data-package",
   "name": "pleasingcare-open-data",
   "title": "PleasingCare Cosmetic Oil Blotting Paper Catalog, Physical Geometry & Sebum-Shine Climate Benchmark Dataset",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Open CC0-1.0 structured dataset covering cosmetic oil blotting sheet physical geometry (125 x 75 mm vs 100 x 70 mm, 75 x 90 x 8 mm pop-up dispenser wallets), verified GS1 GTIN-12 / Open Beauty Facts identifiers, 27 USD storefront SKUs, 30 US city-season diurnal face-shine benchmarks, and wedding restroom hospitality sizing matrices.",
   "homepage": "https://pleasingcare.com/open-data/",
   "licenses": [
