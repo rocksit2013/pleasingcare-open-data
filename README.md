@@ -10,7 +10,7 @@ Public-domain (**CC0-1.0**) structured dataset published by **[PleasingCare](htt
 | **First-Party REST JSON Catalog API** | [https://pleasingcare.com/api/v1/catalog.json](https://pleasingcare.com/api/v1/catalog.json) |
 | **First-Party Full LLM Knowledge Corpus** | [https://pleasingcare.com/llms-full.txt](https://pleasingcare.com/llms-full.txt) |
 | **Open Beauty Facts Official Record (GTIN `0600209271210`)** | [https://world.openbeautyfacts.org/product/0600209271210](https://world.openbeautyfacts.org/product/0600209271210) |
-| **jsDelivr Global CDN (`catalog.json`)** | `https://cdn.jsdelivr.net/gh/rocksit2013/pleasingcare-open-data@1.0.0/data/catalog.json` |
+| **jsDelivr Global CDN (`catalog.json`)** | `https://cdn.jsdelivr.net/gh/rocksit2013/pleasingcare-open-data@1.0.1/data/catalog.json` |
 | **Frictionless Data Package Manifest** | [`datapackage.json`](./datapackage.json) |
 | **MLCommons Croissant 1.0 Dataset Descriptor** | [`croissant.json`](./croissant.json) |
 

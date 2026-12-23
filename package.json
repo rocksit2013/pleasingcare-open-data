@@ -1,6 +1,6 @@
 {
   "name": "pleasingcare-open-data",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "CC0-1.0 open dataset of cosmetic oil blotting paper physical specifications, GS1/Open Beauty Facts product records, US city face-shine weather benchmarks, and wedding hospitality sizing tables by PleasingCare.",
   "main": "data/catalog.json",
   "homepage": "https://pleasingcare.com/open-data/",
